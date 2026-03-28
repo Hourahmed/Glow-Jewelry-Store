@@ -30,6 +30,7 @@ Welcome to the **Glow Jewelry Store**! This is a modern, responsive e-commerce w
 ### Installation
 
 1. **Clone the repository**:
+
    ```bash
    git clone https://github.com/Hourahmed/Glow-Jewelry-Store.git
    ```
